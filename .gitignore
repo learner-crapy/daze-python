@@ -1,0 +1,88 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# pytest cache
+.pytest_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter / IPython
+.ipynb_checkpoints
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.svg
+*.ico
+*.webp
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Audio
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
+
+# Models and data files
+*.h5
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.onnx
+*.pb
+*.model
+*.weights
+*.bin
+
+# Compressed files
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
